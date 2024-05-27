@@ -1,0 +1,6 @@
+Text to Speech API:
+https://console.deepgram.com/login?error=access_denied&state=lZhDCbReEo74JwimAlV3HuFHj6OIhdL4L97-P6NFNUkw5E2cRmfSQZ7-1bRtKamHJjoWovpL8MvMSpfSoRYLu1A8v0I0xrqspsEkqZpvQHbq4s4EkoY7KgDfsYWHbKSNdnz21GXJ-m3hC8Y0YLzQdqM0TSR_imYlq8zcVkRwunuX0ZoIFhvIeWBS905HPQ7t1BYUEtdP-SkVki7mrlpvDTz403kMopzZqFk-8w2fFTFOgFY6ZFrRm9RTqHT0lA2mPcqIH33a42padK2UgWW55cg2YnxHA7vTNT-_mnpse7vSVUjKF9z7l7YZ0xc
+
+
+Fuzzy search API:
+https://www.fusejs.io
